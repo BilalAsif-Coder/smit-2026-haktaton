@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ID Card Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="container" class="container">
+    <h2 >Generate Your ID Card</h2>
+
+    <form id="idForm">
+      <input type="text" id="fname" placeholder="First Name" value="" required>
+      <input type="text" id="lname" placeholder="Last Name" value="" required>
+      <input type="text" id="idnum" placeholder="ID Number" value="" required>
+      <input type="text" id="role" placeholder="Role" value="" required>
+      <input type="email" id="email" placeholder="Email" value="" required>
+      <input type="text" id="institute" placeholder="Institute" value="" required>
+      <input type="file" id="photo" accept="image/*" value=""  required>
+
+      <button type="submit" >Generate ID Card</button>
+    </form>
+  </div>
+
+  <div class="id-card" id="card" style="display: none;">
+    <img id="cardImg">
+    <h3 id="cardName" class="p1"></h3>
+    <p id="cardRole" class="p2"></p>
+    <p id="cardId" class="p3"></p>
+    <p id="cardInst" class="p4"></p>
+  </div> 
+
+  <script src="app.js"></script>
+</body>
+</html>

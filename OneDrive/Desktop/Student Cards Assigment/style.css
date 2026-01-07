@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #020024, #090979, #00d4ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.container {
+  width: 320px;
+  padding: 30px;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  color: #fff;
+}
+
+.container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.container input,
+.container button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 8px;
+}
+
+.container input {
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+}
+
+.container input::placeholder {
+  color: #ddd;
+}
+
+.container button {
+  background: #00d4ff;
+  color: #000;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.id-card {
+  display: flex;
+  align-items: center;
+  justify-content:center ;
+  padding: 50px ;
+  background: rgba(0,0,0,0.7);
+  border-radius: 15px;
+  text-align: center;
+  color: #fff;
+}
+
+.id-card img {
+  margin-bottom: 50px;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  
+}
+
+.p1 , .p2 , .p3 , .p4 {
+  font-size: 40px;
+
+  
+} 
+
+
+
+
+
+
+
+
+
+
